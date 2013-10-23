@@ -4,5 +4,5 @@ This wiki is meant to help you use and enjoy Beehive Forum to it's fullest. Whet
 
 Beehive works well in all modern browsers, and is designed around a screen resolution of 1024x768.
 
-Beehive also has it's own integration for Ajax Chat. This gives user the benefit of chat services as well as forums and message boards.
+Beehive also has it's own integration for Ajax Chat. This gives users the benefit of chat services as well as forums and message boards.
 
