@@ -1,5 +1,3 @@
-# **About Beehive Forum**
-
 Beehive is an open-source project for creating a high-configurable frame-based discussion forum.
 
 To find out why you should use it, read below. Alternatively, skip down to the huge feature list.
