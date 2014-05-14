@@ -3,6 +3,7 @@ If you want your forum's name to show in the navbar you will need to edit index.
 First you will need to make the navbar section taller for the new row you will need to show your forum's name.
 
 For index.php change
+
         $navsize = max(max(min($_SESSION['FONT_SIZE'], 15), 5) * 2, 22);
     } else {
         $navsize = 22;
@@ -13,6 +14,7 @@ change the 22 to how tall you want the two rows to be together. If you leave it 
 _________________________________________________________________________________________________________
 
 Now go to nav.php and change this
+
 cache_disable();
 
 html_draw_top("class=navpage", "js/forumlinks.js");
