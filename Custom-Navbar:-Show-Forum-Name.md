@@ -15,12 +15,15 @@ ________________________________________________________________________________
 
 Now go to nav.php and change this
 
-cache_disable();
+<code>cache_disable();
 
 html_draw_top("class=navpage", "js/forumlinks.js");
 
+</code>
+
 to this
 
+<code>
 cache_disable();
 
 $forum_name = forum_get_setting('forum_name', null, 'A Beehive Forum');
@@ -28,6 +31,8 @@ $forum_name = forum_get_setting('forum_name', null, 'A Beehive Forum');
 html_draw_top("class=navpage", "js/forumlinks.js");
 
 echo "<div width=\"100%\" class=\"forum_title\">$forum_name</div>\n";
+
+</code>
 
 This will add a row above the navigation tabs for your forum's name. If you have more than a single forum on your system, it will show the name of each forum as the visitor enters it. An example of this can be found here -> http://hoforums.hanginoutforums.org/
 
