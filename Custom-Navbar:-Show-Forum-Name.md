@@ -5,8 +5,11 @@ First you will need to make the navbar section taller for the new row you will n
 For index.php change
 
 `       $navsize = max(max(min($_SESSION['FONT_SIZE'], 15), 5) * 2, 22);`
+
     `} else {`
+
         `$navsize = 22;`
+
     `}`
 
 
