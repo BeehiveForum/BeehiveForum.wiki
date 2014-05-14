@@ -15,11 +15,11 @@ ________________________________________________________________________________
 
 Now go to nav.php and change this
 
-<code>cache_disable();
+<div>cache_disable();
 
 html_draw_top("class=navpage", "js/forumlinks.js");
 
-</code>
+</div>
 
 to this
 
