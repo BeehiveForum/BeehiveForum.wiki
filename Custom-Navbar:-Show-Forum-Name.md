@@ -4,26 +4,24 @@ First you will need to make the navbar section taller for the new row you will n
 
 For index.php change
 
-        $navsize = max(max(min($_SESSION['FONT_SIZE'], 15), 5) * 2, 22);
+function <code>        $navsize = max(max(min($_SESSION['FONT_SIZE'], 15), 5) * 2, 22);
     } else {
         $navsize = 22;
     }
+</code>
 
-change the 22 to how tall you want the two rows to be together. If you leave it as is is, when done, you'll end up with two rows 11px high. This is too small. Since you're adding a row, you should consider at least doubling this number.
+Change the 22 to how tall you want the two rows to be together. If you leave it as is is, when done, you'll end up with two rows 11px high. This is too small. Since you're adding a row, you should consider at least doubling this number.
 
 _________________________________________________________________________________________________________
 
 Now go to nav.php and change this
 
-<div>cache_disable();
+cache_disable();
 
 html_draw_top("class=navpage", "js/forumlinks.js");
 
-</div>
-
 to this
 
-<code>
 cache_disable();
 
 $forum_name = forum_get_setting('forum_name', null, 'A Beehive Forum');
@@ -32,11 +30,7 @@ html_draw_top("class=navpage", "js/forumlinks.js");
 
 echo "<div width=\"100%\" class=\"forum_title\">$forum_name</div>\n";
 
-</code>
 
 This will add a row above the navigation tabs for your forum's name. If you have more than a single forum on your system, it will show the name of each forum as the visitor enters it. An example of this can be found here -> http://hoforums.hanginoutforums.org/
 
 This can also be used with the hide tabs customization.
-
-
-
