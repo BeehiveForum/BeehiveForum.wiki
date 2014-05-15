@@ -3,7 +3,7 @@ After numerous attempts to get the coding to show properly in the wiki, with no 
 The links below will take to text copies of the files for you to customize your navbar as you wish.
 ________________________________________________________________________________________________________
 
-[Hide Some Tabs From Guests](http://www.cybatrons.org/downloads/bh/navbarhidetabs)
+[Hide Some Tabs From Guests](http://www.cybatrons.org/dl5/bh/navbarhidetabs)
 
-[Show Forum Name In Navbar](http://www.cybatrons.org/downloads/bh/navbarshowname)
+[Show Forum Name In Navbar](http://www.cybatrons.org/dl5/bh/navbarshowname)
 
