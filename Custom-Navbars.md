@@ -5,3 +5,5 @@ ________________________________________________________________________________
 
 [Hide Some Tabs From Guests](http://www.cybatrons.org/downloads/bh/navbarhidetabs)
 
+[Show Forum Name In Navbar](http://www.cybatrons.org/downloads/bh/navbarshowname)
+
