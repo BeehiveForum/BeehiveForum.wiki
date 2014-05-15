@@ -1,0 +1,7 @@
+After numerous attempts to get the coding to show properly in the wiki, with no success, I'm fed up. So I'm cheating. lol
+
+The links below will take to text copies of the files for you to customize your navbar as you wish.
+________________________________________________________________________________________________________
+
+[Hide Some Tabs From Guests](http://www.cybatrons.org/downloads/bh/navbarhidetabs)
+
