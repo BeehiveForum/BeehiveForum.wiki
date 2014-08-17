@@ -4,13 +4,16 @@ The links below will take to text copies of the files for you to customize your 
 
 ***
 For versions 1.4.1
+[Periodically Refresh Navbar](http://www.cybatrons.org/_dl5/bh/nbrefresh)
+
+[Show New PMs Notification In Navbar](http://www.cybatrons.org/_dl5/bh/nbshownewpms)
 
 ***
 For version 1.4.2.
 
-[Hide Some Tabs From Guests](http://www.cybatrons.org/_dl5/bh/navbarhidetabs142)
+[Hide Some Tabs From Guests](http://www.cybatrons.org/_dl5/bh/nbhidetabs)
 
-[Show Forum Name In Navbar](http://www.cybatrons.org/_dl5/bh/navbarshowfname142)
+[Show Forum Name In Navbar](http://www.cybatrons.org/_dl5/bh/nbshowfname)
 ***
 
 
