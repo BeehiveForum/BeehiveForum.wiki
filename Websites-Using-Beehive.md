@@ -11,7 +11,3 @@ The websites listed here either use Beehive Forum software for their own forum o
 [You Are Dumb](http://www.youaredumb.net/) is not affiliated with any organization or agenda; it's strictly the writing, ranting, and observations of a guy named Bryan who sees dumb stuff.
 
 [gl.u.gg](http://gl.u.gg/forum/)
-
-[RPGame Masters](http://www.rpworlds.org/rpgamemasters/) provides free hosting for RPG (Role Play Gaming) and RPG related Beehive forums with Beehive's version of integrated Ajax Chat. The advertisements shown in the system's header are carefully screened for content, safety, and quality. They use the same modified system layout as HanginOutForums.org.
-
-[Shadow-Born.com](http://www.shadow-born.com/) a website catering to those who tend to live outside the main stream. This not a site for the illegal or perverse, but those more inclined to carry themselves differently in the public eye. Free thinkers. Members may live an alternative lifestyle, believe differently, or simply don't wish to follow along as others do. The site provides free hosting for Beehive forums with Beehive forum Ajax Chat, and uses the same layout as HanginOutForums.
