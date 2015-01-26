@@ -12,7 +12,7 @@ These settings allow your forum to be spidered by search engines like Google, Al
 
 For controlling guest access go to 'User and guest access settings' directly below your search engine access controls and choose Yes or No for each option.
 
-Allow Guest Access: 	
-List Guests in Visitor Log: 	
+* Allow Guest Access: 	
+* List Guests in Visitor Log: 	
  
 Enable Guest Account allows visitors to browse your forum and read posts without registering a user account. A user account is still required if they wish to post or change user preferences. If you disallow guest access, guests won't be able to access your forum and you'll not see guest in your visitor log. Also, disallowing guest access will still allow search engine spidering, unless you disallow it as well.
