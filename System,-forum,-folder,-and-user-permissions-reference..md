@@ -29,7 +29,7 @@ The permissions listed here are not accessible by regular users or moderators, u
 * FM 	Group can moderate all folders - Members can moderate all folders in the forum.
 * UB 	Group is banned - Members can't access forum.
 
-### Global - System wide and not available to individual forum owners on multiple forums systems. Accessible only by website or system owners.
+### Global - System wide and unavailable to individual forum owners on multiple forums systems. Accessible only by website or system owners.
 * User has access to admin tools on all forums
 * User can access forum tools and can create, delete and edit forums
 * User can moderate all folders on all forums
