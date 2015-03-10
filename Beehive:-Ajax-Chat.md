@@ -3,10 +3,27 @@ Download a copy of Ajax Chat for Beehive.
 
 [Beehive Ajax Chat](https://github.com/BeehiveForum/AJAX-Chat)
 
-You can also find this information in a simple, easy to cup and paste file. [Beehive Ajax Chat Install](http://www.cybatrons.org/_dl5/bh/ajaxinstall)
-
 ### If you unzip the file on your computer:
 Go into lib and look for config.php.example. It will show you how to create the config.php file for your chat system. The information for hostname, username, database name, password should be the same as your Beehive config.php file.
+
+***
+
+     // Database connection values:
+     $config['dbConnection'] = array();
+     // Database hostname:
+     $config['dbConnection']['host'] = 'localhost';
+     // Database username:
+     $config['dbConnection']['user'] = 'database_user';
+     // Database password:
+     $config['dbConnection']['pass'] = 'database_password';
+     // Database name:
+     $config['dbConnection']['name'] = 'database_name';
+     // Database type:
+     $config['dbConnection']['type'] = null;
+     // Database link:
+     $config['dbConnection']['link'] = null;
+
+***
 
 FTP the contents of your chat folder into your Beehive forum system root folder: public_html/Beehive.
 
